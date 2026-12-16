@@ -1,6 +1,6 @@
 # IFRS 18 and its effect on the financial statements of Saher Distributors Limited
 
-16 December 2026
+16 December 2026 · **Nasir Ali Soomro**
 
 *Assignment paper · Version 1.0 · Prepared for the Chief Financial Officer, Saher Distributors Limited (listed on the Pakistan Stock Exchange) · Base period: year ended 30 June 2026 · Amounts in Rs million unless stated*
 
